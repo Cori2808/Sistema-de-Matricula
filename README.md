@@ -6,7 +6,6 @@ Developed as a university case study at Universidad Fidélitas.
 
 > **Note:** the code, comments and user interface are in Spanish, as this was a university project.
 
-![Main window](docs/screenshot.png)
 
 ## Features
 
